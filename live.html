@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live - My Journey</title>
+    <link rel="stylesheet" href="styles_live.css">
+</head>
+<body>
+    <header>
+        <img id="logo-overlay" src="logo.png" alt="SJ's Pistons & Pixels logo">
+        <h1>Live Stream</h1>
+        <p>Join the conversation and get real-time advice.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="live.html">Live</a>
+        <a href="archive.html">Episodes</a>
+        <a href="shorts.html">Shorts</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <main>
+        <section id="live-content">
+            <h2>Next Live Session</h2>
+            <p>Our next session is about troubleshooting Node.js servers!</p>
+            <p>Date: August 15, 2025 at 7:00 PM EST</p>
+            <button id="set-reminder-btn">Set a Reminder</button>
+            <p id="reminder-message" style="display: none; color: #ff8c00; margin-top: 10px;">Reminder set! We'll notify you soon.</p>
+        </section>
+
+        <section id="live-container">
+            <div id="video-stream">
+                <!-- This is where your live video stream would be embedded. -->
+                <!-- For now, we'll use a placeholder to represent the stream. -->
+                <img src="https://placehold.co/1280x720/222/FFF?text=Live+Stream+Placeholder" alt="Live Stream Placeholder">
+            </div>
+            <div id="chat-window">
+                <div id="chat-box">
+                    <div class="chat-message bot-message">
+                        <p><strong>Gemini AI:</strong> Welcome to the live chat! I'm here to answer your automotive questions. Ask me anything!</p>
+                    </div>
+                </div>
+                <form id="chat-form">
+                    <input type="text" id="chat-input" placeholder="Ask a question..." required>
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mechanic Turned Coder. All rights reserved.</p>
+    </footer>
+    <script src="script_live.js"></script>
+</body>
+</html>
